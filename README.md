@@ -1,3 +1,4 @@
+![Racem Boujelben - Biomedical Engineering](banner.png)
 # Hi there, I'm Racem Boujelben 👋
 
 ### Biomedical Engineering Student | Artificial Intelligence | Robotics | Healthcare Innovation
