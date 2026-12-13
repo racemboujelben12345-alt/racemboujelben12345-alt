@@ -2,7 +2,7 @@
 
 ![Racem Boujelben — Biomedical Engineering](banner.png)
 
-**Biomedical Engineering Student · Biomedical AI · Medical Imaging · Research Software**
+> Biomedical Engineering Student · Biomedical AI · Medical Imaging · Research Software
 
 I am a biomedical engineering student at **INTEK — University of Jendouba, Tunisia**. I work at the intersection of biomedical engineering, image analysis, software development, and intelligent healthcare systems.
 
