@@ -8,7 +8,7 @@ I am a biomedical engineering student at **INTEK — University of Jendouba, Tun
 
 My focus is on building research-oriented engineering workflows that are traceable, reproducible, and honest about what the available evidence can—and cannot—support.
 
-[Explore my GitHub repositories](https://github.com/racemboujelben12345-alt?tab=repositories) · [SMARTBIO_PRO portfolio](https://racemboujelben12345-alt.github.io/SMARTBIO_PRO-Portfolio/) · [Intelligent Ultrasound Digital Twin](https://github.com/racemboujelben12345-alt/Intelligent-Ultrasound-Digital-Twin-Portfolio)
+[Explore my GitHub repositories](https://github.com/racemboujelben12345-alt?tab=repositories) · [SMARTBIO_PRO portfolio](https://racemboujelben12345-alt.github.io/SMARTBIO_PRO-Portfolio/) · [Intelligent Ultrasound live portfolio](https://racemboujelben12345-alt.github.io/Intelligent-Ultrasound-Digital-Twin-Portfolio/) · [Intelligent Ultrasound repository](https://github.com/racemboujelben12345-alt/Intelligent-Ultrasound-Digital-Twin-Portfolio)
 
 ---
 
@@ -37,7 +37,8 @@ The engineering approach emphasizes image-quality checks, ROI review, acquisitio
 
 A biomedical-engineering research framework exploring provenance-aware ultrasound image analysis, reference-state comparison, uncertainty safeguards, controlled digital stress tests, and evidence-oriented reporting.
 
-- [Read the public research documentation](https://github.com/racemboujelben12345-alt/Intelligent-Ultrasound-Digital-Twin-Portfolio)
+- [Open the live research portfolio](https://racemboujelben12345-alt.github.io/Intelligent-Ultrasound-Digital-Twin-Portfolio/)
+- [Browse the public GitHub repository](https://github.com/racemboujelben12345-alt/Intelligent-Ultrasound-Digital-Twin-Portfolio)
 
 **Demonstration and validation scope:** this public repository is a documentation-focused portfolio, not the full executable implementation or a hosted dashboard. Digital software stress tests are not physical scanner validation. The project is not a clinical device and does not claim clinical validation.
 
