@@ -31,7 +31,7 @@ The engineering approach emphasizes image-quality checks, ROI review, acquisitio
 - [Open the public project portfolio](https://racemboujelben12345-alt.github.io/SMARTBIO_PRO-Portfolio/)
 - [Browse the portfolio source](https://github.com/racemboujelben12345-alt/SMARTBIO_PRO-Portfolio)
 
-**Evidence boundary:** documented structural audits and software checks do not establish quantitative or clinical validity. The project is not a diagnostic device, and no clinical performance claim is made. The executable research source is maintained separately from the public portfolio.
+**Scientific scope:** documented structural audits and software checks do not establish quantitative or clinical validity. The project is not a diagnostic device, and no clinical performance claim is made. The executable research source is maintained separately from the public portfolio.
 
 ### 2. Intelligent Ultrasound Digital Twin
 
@@ -39,7 +39,7 @@ A biomedical-engineering research framework exploring provenance-aware ultrasoun
 
 - [Read the public research documentation](https://github.com/racemboujelben12345-alt/Intelligent-Ultrasound-Digital-Twin-Portfolio)
 
-**Evidence boundary:** this public repository is a documentation-focused portfolio, not the full executable implementation or a hosted dashboard. Digital software stress tests are not physical scanner validation. The project is not a clinical device and does not claim clinical validation.
+**Demonstration and validation scope:** this public repository is a documentation-focused portfolio, not the full executable implementation or a hosted dashboard. Digital software stress tests are not physical scanner validation. The project is not a clinical device and does not claim clinical validation.
 
 ## How I approach engineering
 
